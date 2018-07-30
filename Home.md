@@ -9,7 +9,7 @@ It needs the QuickTime SDK and I've been using 5.01 forever, expected path at ro
 
 So something like this
 
-Carrara6SDK
+Carrara6SDK<br>
 Carrara7SDK
 Carrara8SDK
 CarraraExtensions
