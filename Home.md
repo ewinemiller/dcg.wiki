@@ -10,8 +10,8 @@ It needs the QuickTime SDK and I've been using 5.01 forever, expected path at ro
 So something like this
 
 Carrara6SDK<br>
-Carrara7SDK
-Carrara8SDK
-CarraraExtensions
-Library
+Carrara7SDK<br>
+Carrara8SDK<br>
+CarraraExtensions<br>
+Library<br>
 QT_5.0.1_Win_SDK
