@@ -2,7 +2,7 @@ Welcome to the DCG open source wiki!
 
 # Building
 
-Carrara## 
+## Carrara 
 
 Project files are in Visual Studio 2005 and XCode 3.2.6
 
@@ -19,7 +19,7 @@ CarraraExtensions<br>
 Library<br>
 QT_5.0.1_Win_SDK
 
-LightWave## 
+## LightWave 
 
 Projects are in Visual Studio 2017 and XCode 9.2
 
